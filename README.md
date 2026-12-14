@@ -1,2 +1,0 @@
-# BOCETO
-boceto
